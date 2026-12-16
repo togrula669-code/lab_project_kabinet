@@ -1,0 +1,37 @@
+{% extends "_teacher.html" %}
+{% block title %}Register student{% endblock %}
+{% block heading %}Register a new student{% endblock %}
+{% block content %}
+<section class="grid-2">
+  <form class="card form" method="post" autocomplete="off">
+    <div class="two">
+      <label class="field"><span>Name</span><input name="name" value="{{ form.name }}" placeholder="Student's name" required></label>
+      <label class="field"><span>Surname</span><input name="surname" value="{{ form.surname }}" placeholder="Student's surname" required></label>
+    </div>
+    <label class="field"><span>Email address</span><input name="email" type="email" value="{{ form.email }}" placeholder="name@gmail.com" pattern="^[\w.\-]+@gmail\.com$" required></label>
+    <label class="field"><span>Password</span>
+      <div class="pw"><input name="password" type="password" id="newpw" placeholder="Set a new password" required><button type="button" class="eye" data-toggle-pw>👁</button></div>
+    </label>
+    <ul class="pw-rules" data-rules-for="#newpw">
+      <li data-rule="lower">Add at least one Lowercase Letter</li>
+      <li data-rule="upper">Add at least one Uppercase Letter</li>
+      <li data-rule="num">Add at least one Number</li>
+      <li data-rule="len">Password must be at least 8 characters</li>
+    </ul>
+    <button class="btn primary wide">Register student</button>
+  </form>
+  <div class="card info">
+    <h3>What gets created</h3>
+    <p class="muted">A new account with an empty journal for all six subjects and exam results set to 0.</p>
+    <ul class="credits">
+      <li><span>💻 Programming</span><b>6 credits</b></li>
+      <li><span>🔐 Information Security</span><b>6 credits</b></li>
+      <li><span>∑ Mathematical Analysis</span><b>6 credits</b></li>
+      <li><span>🏛️ History of Azerbaijan</span><b>5 credits</b></li>
+      <li><span>🛡️ Civil Defence</span><b>3 credits</b></li>
+      <li><span>📘 XDIAK</span><b>4 credits</b></li>
+    </ul>
+    <p class="tiny muted">The password is stored as a SHA-256 hash, exactly as in the Python version.</p>
+  </div>
+</section>
+{% endblock %}

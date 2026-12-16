@@ -1,0 +1,40 @@
+{% extends "_student.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block heading %}Welcome, {{ st.name|upper }} {{ st.surname|upper }} 👋{% endblock %}
+{% block content %}
+<section class="stats">
+  <div class="stat"><span class="k">Average mark</span><b data-count="{{ stats.avg_mark }}">{{ stats.avg_mark }}</b><small>out of 10</small></div>
+  <div class="stat"><span class="k">Lessons attended</span><b data-count="{{ stats.attended }}">{{ stats.attended }}</b><small>i/e, all subjects</small></div>
+  <div class="stat warn"><span class="k">Absences</span><b data-count="{{ stats.absent }}">{{ stats.absent }}</b><small>q/b, all subjects</small></div>
+  <div class="stat good"><span class="k">Subjects passed</span><b>{{ stats.passed }}/{{ finals|length }}</b><small>final result above 50</small></div>
+</section>
+
+<section class="grid-2">
+  <div class="card">
+    <div class="card-head"><h3>My subjects</h3><a href="{{ url_for('student_journal') }}" class="link">Open journal →</a></div>
+    <div class="subject-list">
+      {% for j in journals %}{% set f = finals[loop.index0] %}
+      <a class="subject-row" href="{{ url_for('student_journal', subject=j.subject) }}">
+        <span class="ic">{{ icons[j.subject] }}</span>
+        <span class="nm">{{ j.subject }}<small>{{ j.marks|length }} marks · q/b {{ j.qb }}</small></span>
+        <span class="bar"><i style="width: {{ (f.total if f.total < 100 else 100) }}%" class="{{ 'bad' if f.failed or j.failed else 'good' }}"></i></span>
+        <span class="pill {{ 'bad' if f.failed or j.failed else 'good' }}">{{ f.total }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><h3>Today · {{ today }}</h3><a href="{{ url_for('student_schedule') }}" class="link">Full week →</a></div>
+    {% if today_classes %}
+      <ol class="timeline">
+        {% for subj, kind in today_classes %}
+        <li><span class="dot"></span><div><b>{{ icons[subj] }} {{ subj }}</b><small>{{ kind }} · Pair {{ loop.index }}</small></div></li>
+        {% endfor %}
+      </ol>
+    {% else %}
+      <div class="empty">🌴 No classes today. Enjoy your weekend!</div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

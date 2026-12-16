@@ -1,0 +1,58 @@
+{
+    "q.asya@gmail.com": {
+        "password": "cdeb95a3849b420913fb5fa8f81aeacb6260ca7d371cf4d417fcd49fbab0b566",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "Information Security"
+    },
+    "es.fidan@gmail.com": {
+        "password": "8746d78d870d325bd77645528b3cf4d12ba6652cf721bc0f36c1e1002ff4033e",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "Programming"
+    },
+    "m.sahibe@gmail.com": {
+        "password": "c4ecbb9b72ae534bf25e8dd139a3ea3857883c4c9ca8399049463384dca8cea2",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "History of Azerbaijan"
+    },
+    "k.ayten@gmail.com": {
+        "password": "f236b5a8d950bd0966522a8b08b2a670c0185944f6405a9116563134dc169514",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "XDIAK"
+    },
+    "s.sevda@gmail.com": {
+        "password": "c229e1566f8c59a83a6e19adb4bd396cd60c5276f0453b08d2a31efa5ca6f539",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "Mathematical Analysis"
+    },
+    "el.fidan@gmail.com": {
+        "password": "9dbe5b10164cb6445064f5a90d8ea6b15cdc5dd27f314b2e4e557ff414e81738",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "Civil Defence"
+    },
+    "admin@gmail.com": {
+        "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "ban": {
+            "condition": false,
+            "start": 0
+        },
+        "subject": "Civil Defence"
+    }
+}

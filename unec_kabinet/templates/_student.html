@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block avatar %}{{ st.name[0] }}{{ st.surname[0] }}{% endblock %}
+{% block who %}<strong>{{ st.name }} {{ st.surname }}</strong><small>Student · {{ st.mail }}</small>{% endblock %}
+{% block crumb %}Student panel{% endblock %}

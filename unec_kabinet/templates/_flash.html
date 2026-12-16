@@ -1,0 +1,9 @@
+{% with msgs = get_flashed_messages(with_categories=true) %}
+  {% if msgs %}
+  <div class="flashes">
+    {% for cat, msg in msgs %}
+      <div class="flash {{ cat }}"><span>{{ '✅' if cat == 'ok' else '⚠️' }}</span>{{ msg }}<button class="x" aria-label="Close">×</button></div>
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endwith %}

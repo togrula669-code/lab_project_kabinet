@@ -1,0 +1,34 @@
+{% extends "_student.html" %}
+{% block title %}Final results{% endblock %}
+{% block heading %}Final results{% endblock %}
+{% block content %}
+<p class="muted">Choose subject</p>
+<div class="chips">
+  {% for s in subjects %}
+    <a class="chip {{ 'on' if s == subject }}" href="{{ url_for('student_final', subject=s) }}">{{ icons[s] }} {{ s }}</a>
+  {% endfor %}
+</div>
+
+<section class="card final {{ 'failed' if f.failed else 'passed' }}">
+  <div class="final-score">
+    <div class="ring huge" style="--p: {{ f.total if f.total < 100 else 100 }}"><span><b>{{ f.total }}</b><small>/ 100</small></span></div>
+    <div>
+      <h3>{{ icons[subject] }} {{ subject }}</h3>
+      {% if f.failed %}
+        <p class="verdict bad">❌ You FAILED from {{ subject }} with {{ f.total }} result.</p>
+      {% else %}
+        <p class="verdict good">🎉 Your final result from {{ subject }} is {{ f.total }}.</p>
+      {% endif %}
+      {% if f.absence_failed %}<p class="banner bad small">Note: the absence limit is also exceeded for this subject.</p>{% endif %}
+    </div>
+  </div>
+  <div class="breakdown">
+    <div><span>Journal points</span><b>{{ f.journal_points }}</b></div>
+    <div class="plus">+</div>
+    <div><span>Exam result</span><b>{{ f.exam }}</b></div>
+    <div class="plus">=</div>
+    <div class="tot"><span>Total</span><b>{{ f.total }}</b></div>
+  </div>
+  <p class="tiny muted">Pass mark: more than {{ pass_limit }} points. Journal points = average mark × 2 + 1 when you have 4 or more marks, otherwise sum of marks ÷ 4.</p>
+</section>
+{% endblock %}

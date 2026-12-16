@@ -1,0 +1,41 @@
+{% extends "_teacher.html" %}
+{% block title %}Digital journal{% endblock %}
+{% block heading %}Teacher's Digital Journal{% endblock %}
+{% block content %}
+<section class="card">
+  <div class="card-head">
+    <h3>📒 {{ t_subject }} · today's lesson</h3>
+    <input class="search" data-filter="#journal" placeholder="🔎 Search student…" value="{{ q }}">
+  </div>
+  <p class="muted tiny">For each student: choose a mark (optional) and press <b>Present</b>, or press <b>Absent</b>. Present adds 1 to i/e, Absent adds 1 to q/b.</p>
+  <div class="table-wrap">
+  <table id="journal">
+    <thead><tr><th>Student</th><th>i/e</th><th>q/b</th><th>Current marks</th><th class="right">Record</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr>
+        <td><span class="mini-av">{{ r.name[0] }}</span><span>{{ r.name }}<small class="block muted">{{ r.mail }}</small></span></td>
+        <td>{{ r.ie }}</td>
+        <td class="{{ 'red' if r.failed }}">{{ r.qb }}{% if r.failed %} ⚠️{% endif %}</td>
+        <td>{% for m in r.marks %}<span class="mark sm m{{ m }}">{{ m }}</span>{% else %}<span class="muted">—</span>{% endfor %}</td>
+        <td class="right">
+          <form method="post" class="row-form">
+            <input type="hidden" name="mail" value="{{ r.mail }}">
+            <input type="hidden" name="q" value="{{ q }}">
+            <select name="mark" aria-label="Mark">
+              <option value="">No mark</option>
+              {% for i in range(10, -1, -1) %}<option value="{{ i }}">{{ i }}</option>{% endfor %}
+            </select>
+            <button class="btn good sm" name="presence" value="y">✓ Present</button>
+            <button class="btn bad sm" name="presence" value="n">✗ Absent</button>
+          </form>
+        </td>
+      </tr>
+    {% else %}
+      <tr><td colspan="5" class="empty">This email doesn't exist.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends "_student.html" %}
+{% block title %}Class schedule{% endblock %}
+{% block heading %}Weekly class schedule{% endblock %}
+{% block content %}
+<section class="week">
+  {% for day, lessons in schedule %}
+  <div class="day {{ 'today' if day == today }}">
+    <div class="day-head">{{ day }}{% if day == today %}<span class="tag">Today</span>{% endif %}</div>
+    {% for subj, kind in lessons %}
+      <div class="lesson {{ kind|lower }}">
+        <span class="no">{{ loop.index }}</span>
+        <div><b>{{ icons[subj] }} {{ subj }}</b><small>{{ kind }}</small></div>
+      </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+<div class="legend big"><span><em class="lecture"></em>Lecture</span><span><em class="seminar"></em>Seminar</span><span><em class="lab"></em>Lab</span></div>
+{% endblock %}

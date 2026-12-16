@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Unec_Kabinet{% endblock %} · Student Management System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="{% block body_class %}app{% endblock %}">
+{% block layout %}
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="{{ url_for(session.role ~ '_home') }}">
+      <span class="brand-mark">UK</span>
+      <span><strong>Unec_Kabinet</strong><small>Student Management</small></span>
+    </a>
+    <nav class="nav">
+      {% if session.role == 'student' %}
+        <a class="{{ 'on' if active=='home' }}" href="{{ url_for('student_home') }}"><i>🏠</i>Dashboard</a>
+        <a class="{{ 'on' if active=='journal' }}" href="{{ url_for('student_journal') }}"><i>📒</i>Digital journal</a>
+        <a class="{{ 'on' if active=='schedule' }}" href="{{ url_for('student_schedule') }}"><i>🗓️</i>Class schedule</a>
+        <a class="{{ 'on' if active=='exams' }}" href="{{ url_for('student_exams') }}"><i>📝</i>Exam results</a>
+        <a class="{{ 'on' if active=='final' }}" href="{{ url_for('student_final') }}"><i>🎓</i>Final results</a>
+      {% else %}
+        <a class="{{ 'on' if active=='home' }}" href="{{ url_for('teacher_home') }}"><i>🏠</i>Dashboard</a>
+        <a class="{{ 'on' if active=='journal' }}" href="{{ url_for('teacher_journal') }}"><i>📒</i>Digital journal</a>
+        <a class="{{ 'on' if active=='exams' }}" href="{{ url_for('teacher_exams') }}"><i>📝</i>Exam results</a>
+        <a class="{{ 'on' if active=='register' }}" href="{{ url_for('teacher_register') }}"><i>➕</i>Register student</a>
+        <a class="{{ 'on' if active=='remove' }}" href="{{ url_for('teacher_remove') }}"><i>🗑️</i>Remove student</a>
+      {% endif %}
+    </nav>
+    <div class="side-user">
+      <div class="avatar">{% block avatar %}{% endblock %}</div>
+      <div class="who">{% block who %}{% endblock %}</div>
+      <a class="logout" href="{{ url_for('logout') }}" title="Exit">⎋ Exit</a>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <p class="crumb">{% block crumb %}{% endblock %}</p>
+        <h1>{% block heading %}{% endblock %}</h1>
+      </div>
+      <div class="top-right">{% block top_right %}{% endblock %}</div>
+    </header>
+    {% include "_flash.html" %}
+    {% block content %}{% endblock %}
+    <footer class="foot">© {{ year }} Unec_Kabinet · Student Management System</footer>
+  </main>
+</div>
+{% endblock %}
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

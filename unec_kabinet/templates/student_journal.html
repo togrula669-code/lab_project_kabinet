@@ -1,0 +1,43 @@
+{% extends "_student.html" %}
+{% block title %}Digital journal{% endblock %}
+{% block heading %}Digital journal{% endblock %}
+{% block content %}
+<p class="muted">Choose subject</p>
+<div class="chips">
+  {% for s in subjects %}
+    <a class="chip {{ 'on' if s == subject }}" href="{{ url_for('student_journal', subject=s) }}">{{ icons[s] }} {{ s }}</a>
+  {% endfor %}
+</div>
+
+<section class="card journal">
+  <div class="card-head"><h3>{{ icons[subject] }} {{ subject }}</h3><span class="muted">Your attendance</span></div>
+
+  {% if j.failed %}
+    <div class="banner bad">❌ You <b>FAILED</b> from {{ subject }} for exceeding the allowed absence limit with <b>{{ j.qb }}</b> absences.</div>
+  {% endif %}
+
+  <div class="stats three">
+    <div class="stat good"><span class="k">i/e · Present</span><b>{{ j.ie }}</b></div>
+    <div class="stat {{ 'bad' if j.failed else 'warn' }}"><span class="k">q/b · Absent</span><b>{{ j.qb }}</b><small>limit {{ limit }}</small></div>
+    <div class="stat"><span class="k">Average mark</span><b>{{ ((j.marks|sum) / (j.marks|length))|round(1) if j.marks else '—' }}</b></div>
+  </div>
+
+  <div class="attendance">
+    <div class="att-bar">
+      {% set total = j.ie + j.qb %}
+      <i class="good" style="width: {{ (j.ie / total * 100) if total else 0 }}%"></i>
+      <i class="bad" style="width: {{ (j.qb / total * 100) if total else 0 }}%"></i>
+    </div>
+    <div class="legend"><span><em class="good"></em>Present {{ j.ie }}</span><span><em class="bad"></em>Absent {{ j.qb }}</span></div>
+  </div>
+
+  <h4>Marks</h4>
+  {% if j.marks %}
+    <div class="marks">
+      {% for m in j.marks %}<span class="mark m{{ m }}">{{ m }}</span>{% endfor %}
+    </div>
+  {% else %}
+    <div class="empty">No marks yet.</div>
+  {% endif %}
+</section>
+{% endblock %}

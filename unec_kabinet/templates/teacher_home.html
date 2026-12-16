@@ -1,0 +1,40 @@
+{% extends "_teacher.html" %}
+{% block title %}Teacher dashboard{% endblock %}
+{% block heading %}Welcome to Teacher Panel 👋{% endblock %}
+{% block content %}
+<section class="stats">
+  <div class="stat"><span class="k">Students</span><b>{{ stats.students }}</b><small>in {{ t_subject }}</small></div>
+  <div class="stat good"><span class="k">Average mark</span><b>{{ stats.avg_mark }}</b><small>journal, out of 10</small></div>
+  <div class="stat"><span class="k">Average exam</span><b>{{ stats.avg_exam }}</b><small>out of 80</small></div>
+  <div class="stat bad"><span class="k">Over absence limit</span><b>{{ stats.at_risk }}</b><small>q/b above {{ limit }}</small></div>
+</section>
+
+<section class="quick">
+  <a class="q-card" href="{{ url_for('teacher_journal') }}"><i>📒</i><b>Digital journal</b><small>Mark presence and grades</small></a>
+  <a class="q-card" href="{{ url_for('teacher_exams') }}"><i>📝</i><b>Exam results</b><small>Add scores out of 80</small></a>
+  <a class="q-card" href="{{ url_for('teacher_register') }}"><i>➕</i><b>Register student</b><small>Create a new account</small></a>
+  <a class="q-card" href="{{ url_for('teacher_remove') }}"><i>🗑️</i><b>Remove student</b><small>Delete from database</small></a>
+</section>
+
+<section class="card">
+  <div class="card-head"><h3>Class overview · {{ t_subject }}</h3><input class="search" data-filter="#overview" placeholder="🔎 Search student…"></div>
+  <div class="table-wrap">
+  <table id="overview">
+    <thead><tr><th>Student</th><th>Email</th><th>i/e</th><th>q/b</th><th>Marks</th><th>Exam</th><th>Status</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr>
+        <td><span class="mini-av">{{ r.name[0] }}</span>{{ r.name }}</td>
+        <td class="muted">{{ r.mail }}</td>
+        <td>{{ r.ie }}</td>
+        <td class="{{ 'red' if r.failed }}">{{ r.qb }}</td>
+        <td>{% for m in r.marks %}<span class="mark sm m{{ m }}">{{ m }}</span>{% else %}<span class="muted">—</span>{% endfor %}</td>
+        <td><b>{{ r.exam }}</b></td>
+        <td>{% if r.failed %}<span class="pill bad">Failed (absence)</span>{% else %}<span class="pill good">Active</span>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}

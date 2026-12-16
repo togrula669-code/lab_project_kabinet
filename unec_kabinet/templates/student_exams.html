@@ -1,0 +1,15 @@
+{% extends "_student.html" %}
+{% block title %}Exam results{% endblock %}
+{% block heading %}Exam results{% endblock %}
+{% block content %}
+<section class="exam-grid">
+  {% for subj, score in results.items() %}
+  {% set pct = (score / exam_max * 100)|round|int %}
+  <div class="card exam">
+    <div class="ring" style="--p: {{ pct }}"><span><b>{{ score }}</b><small>/ {{ exam_max }}</small></span></div>
+    <h3>{{ icons[subj] }} {{ subj }}</h3>
+    <span class="pill {{ 'good' if pct >= 70 else ('warn' if pct >= 45 else 'bad') }}">{{ pct }}%</span>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% block avatar %}{{ t_mail[0]|upper }}{% endblock %}
+{% block who %}<strong>{{ t_mail }}</strong><small>Teacher · {{ t_subject }}</small>{% endblock %}
+{% block crumb %}Teacher panel · {{ t_subject }}{% endblock %}

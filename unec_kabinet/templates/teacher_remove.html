@@ -1,0 +1,38 @@
+{% extends "_teacher.html" %}
+{% block title %}Remove student{% endblock %}
+{% block heading %}Remove a student{% endblock %}
+{% block content %}
+<section class="card">
+  <div class="card-head">
+    <h3>🗑️ Students in database · {{ rows|length }}</h3>
+    <input class="search" data-filter="#remove" placeholder="🔎 Search student…">
+  </div>
+  <div class="table-wrap">
+  <table id="remove">
+    <thead><tr><th>Student</th><th>Email</th><th class="right">Action</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr>
+        <td><span class="mini-av">{{ r.name[0] }}</span>{{ r.name }}</td>
+        <td class="muted">{{ r.mail }}</td>
+        <td class="right"><button class="btn bad sm ghost" data-remove="{{ r.mail }}" data-name="{{ r.name }}">Remove</button></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<div class="modal" id="confirm" hidden>
+  <form class="modal-card" method="post">
+    <div class="modal-ic">⚠️</div>
+    <h3>Are you sure?</h3>
+    <p>Do you sure delete <b data-slot="name"></b> (<span data-slot="mail"></span>) from database? This cannot be undone.</p>
+    <input type="hidden" name="mail">
+    <div class="modal-actions">
+      <button class="btn ghost" name="sure" value="n" type="button" data-close>No, keep</button>
+      <button class="btn bad" name="sure" value="y">Yes, remove</button>
+    </div>
+  </form>
+</div>
+{% endblock %}
