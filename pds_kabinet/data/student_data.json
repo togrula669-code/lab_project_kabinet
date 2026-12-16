@@ -2078,7 +2078,7 @@
             "XDIAK": 4
         }
     },
-    "togrula435@gmail.com": {
+    "togrula669@gmail.com": {
         "student_name": "Togrul",
         "student_surname": "Aliyev",
         "password": "310fe84e718a02046e21a15b18b78929f67d0964fb9870be63df618b015d3f59",
@@ -2383,65 +2383,6 @@
             "History of Azerbaijan": 70,
             "Civil Defence": 71,
             "XDIAK": 66
-        },
-        "subjects": {
-            "Programming": 6,
-            "Information Security": 6,
-            "Mathematical Analysis": 6,
-            "History of Azerbaijan": 5,
-            "Civil Defence": 3,
-            "XDIAK": 4
-        }
-    },
-    "togrula669@gmail.com": {
-        "student_name": "Togrul",
-        "student_surname": "Aliyev",
-        "password": "b2321cd42173c5af57b62697145783cf2c06588600e4c85455b64b19f1435aeb",
-        "ban": {
-            "condition": false,
-            "start": 0
-        },
-        "journal": {
-            "subjects": {
-                "Programming": {
-                    "q/b": 0,
-                    "i/e": 0,
-                    "mark": []
-                },
-                "Information Security": {
-                    "q/b": 0,
-                    "i/e": 0,
-                    "mark": []
-                },
-                "Mathematical Analysis": {
-                    "q/b": 0,
-                    "i/e": 0,
-                    "mark": []
-                },
-                "History of Azerbaijan": {
-                    "q/b": 0,
-                    "i/e": 0,
-                    "mark": []
-                },
-                "Civil Defence": {
-                    "q/b": 0,
-                    "i/e": 0,
-                    "mark": []
-                },
-                "XDIAK": {
-                    "q/b": 0,
-                    "i/e": 0,
-                    "mark": []
-                }
-            }
-        },
-        "exam_results": {
-            "Programming": 0,
-            "Information Security": 0,
-            "Mathematical Analysis": 0,
-            "History of Azerbaijan": 0,
-            "Civil Defence": 0,
-            "XDIAK": 0
         },
         "subjects": {
             "Programming": 6,
