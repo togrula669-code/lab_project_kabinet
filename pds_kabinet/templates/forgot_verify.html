@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Reset password{% endblock %}
+{% block body_class %}auth{% endblock %}
+{% block layout %}
+<div class="auth-card-wrap" style="min-height:100vh">
+  <form class="auth-card" method="post" autocomplete="off">
+    <span class="brand-mark">PK</span>
+    {% if not r.verified %}
+      <h2 style="margin-top:16px">Check your email</h2>
+      <p class="muted">We sent a code to <b>{{ r.mail }}</b>. Write the code to verify your identity.</p>
+      <div class="steps"><span class="on"></span><span class="on"></span><span></span></div>
+      {% include "_flash.html" %}
+      <label class="field"><span>Verification code</span>
+        <input class="code-input" name="code" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" placeholder="••••••" required autofocus></label>
+      <button class="btn primary wide">Verify →</button>
+      <a class="back-link" href="{{ url_for('forgot', mail=r.mail) }}">Didn't get it? Send a new code</a>
+    {% else %}
+      <h2 style="margin-top:16px">Set a new password</h2>
+      <p class="muted">For <b>{{ r.mail }}</b></p>
+      <div class="steps"><span class="on"></span><span class="on"></span><span class="on"></span></div>
+      {% include "_flash.html" %}
+      <label class="field"><span>New password</span>
+        <div class="pw"><input type="password" name="password" id="newpw" placeholder="Enter your new password" required autofocus><button type="button" class="eye" data-toggle-pw>👁</button></div></label>
+      <ul class="pw-rules" data-rules-for="#newpw">
+        <li data-rule="lower">Add at least one Lowercase Letter</li>
+        <li data-rule="upper">Add at least one Uppercase Letter</li>
+        <li data-rule="num">Add at least one Number</li>
+        <li data-rule="len">Password must be at least 8 characters</li>
+      </ul>
+      <button class="btn primary wide">Save new password</button>
+    {% endif %}
+    <a class="back-link" href="{{ url_for('login') }}" style="display:block">← Back to login</a>
+  </form>
+</div>
+{% endblock %}

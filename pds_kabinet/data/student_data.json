@@ -1,0 +1,2396 @@
+{
+  "nuray482@gmail.com": {
+    "student_name": "Nuray",
+    "student_surname": "Cahangirzade",
+    "password": "e942cfa2e6722cedf756ba492aaabbf91f4d8bf6c09cbb7e5fcc5d464aa7636c",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "8",
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10",
+            "6",
+            "10"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 8,
+          "i/e": 5,
+          "mark": [
+            "7",
+            "6",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "10",
+            "7",
+            "10"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "10",
+            "10",
+            "10",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "7",
+            "7"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 80,
+      "Information Security": 68,
+      "Mathematical Analysis": 56,
+      "History of Azerbaijan": 28,
+      "Civil Defence": 67,
+      "XDIAK": 79
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "teymur617@gmail.com": {
+    "student_name": "Teymur",
+    "student_surname": "Ceferov",
+    "password": "272602775e01aa9b148af474be26f71d6476014b97a043698d2b5f83a92e23c8",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "10",
+            "6"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "6",
+            "7",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "10",
+            "7",
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "7",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 67,
+      "Information Security": 26,
+      "Mathematical Analysis": 37,
+      "History of Azerbaijan": 46,
+      "Civil Defence": 30,
+      "XDIAK": 49
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "murad293@gmail.com": {
+    "student_name": "Murad",
+    "student_surname": "Dostiyev",
+    "password": "9c39f87840c990b0da3874bb7178032d901c703cd93fb0b7cd9ccde2a335b0ff",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "9"
+          ]
+        },
+        "Information Security": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "7",
+            "6",
+            "8",
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "7",
+            "6",
+            "7",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "10",
+            "8",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 80,
+      "Information Security": 30,
+      "Mathematical Analysis": 79,
+      "History of Azerbaijan": 57,
+      "Civil Defence": 62,
+      "XDIAK": 70
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "hacimemmed751@gmail.com": {
+    "student_name": "Hacimemmed",
+    "student_surname": "Haciyev",
+    "password": "70c2ba35f10a09917f31b0daaefac436c08daef6e1fbdccf310931ed0bf083bd",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "6",
+            "6",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "9",
+            "9",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "6",
+            "7",
+            "6"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "8"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 40,
+      "Information Security": 54,
+      "Mathematical Analysis": 39,
+      "History of Azerbaijan": 43,
+      "Civil Defence": 56,
+      "XDIAK": 30
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "mustafa826@gmail.com": {
+    "student_name": "Mustafa",
+    "student_surname": "Haciyev",
+    "password": "fcde89694ba4c536820fa1556fae6c2f02af986751f1813b7b8f1b729c095dac",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "7",
+            "8",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "10",
+            "9",
+            "7",
+            "10"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "7",
+            "7",
+            "9"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "9",
+            "7",
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "9",
+            "8",
+            "8"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 80,
+      "Information Security": 23,
+      "Mathematical Analysis": 63,
+      "History of Azerbaijan": 58,
+      "Civil Defence": 78,
+      "XDIAK": 57
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "fatime394@gmail.com": {
+    "student_name": "Fatime",
+    "student_surname": "Huseynzade",
+    "password": "9b6f942005e87c3b4030cb054a33b0fb8e9def19bba3a4c6ba4d3cebded3f5dd",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "6"
+          ]
+        },
+        "Information Security": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "8",
+            "8",
+            "8"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "8",
+            "9"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "6",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 80,
+      "Information Security": 22,
+      "Mathematical Analysis": 68,
+      "History of Azerbaijan": 67,
+      "Civil Defence": 27,
+      "XDIAK": 80
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "nuray735@gmail.com": {
+    "student_name": "Nuray",
+    "student_surname": "Hasenli",
+    "password": "1bb1086d825cc85803b0b0f10a19ff8f45cedadb93b82673c0e4e91f1d892bab",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "9",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "8",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "9",
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "10",
+            "9",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "10",
+            "7",
+            "9"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 56,
+      "Information Security": 74,
+      "Mathematical Analysis": 37,
+      "History of Azerbaijan": 33,
+      "Civil Defence": 63,
+      "XDIAK": 53
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "sudabe518@gmail.com": {
+    "student_name": "Sudabe",
+    "student_surname": "Hasenli",
+    "password": "7fc0aa43c21b67668801634854830a01e1529b56df530ca390be35265dbe7a29",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "9",
+            "6",
+            "8",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "7",
+            "7",
+            "6",
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "10",
+            "6",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "7"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 71,
+      "Information Security": 68,
+      "Mathematical Analysis": 23,
+      "History of Azerbaijan": 42,
+      "Civil Defence": 35,
+      "XDIAK": 40
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "zamin642@gmail.com": {
+    "student_name": "Zamin",
+    "student_surname": "Meherremov",
+    "password": "3e59c8cb1c338106a20cd79caea21f2244de54dee39f8290cfd61a0fae061c20",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "8",
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "7",
+            "10",
+            "9"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "6"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "8",
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "8"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "9"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 54,
+      "Information Security": 24,
+      "Mathematical Analysis": 59,
+      "History of Azerbaijan": 41,
+      "Civil Defence": 40,
+      "XDIAK": 77
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "arzu381@gmail.com": {
+    "student_name": "Arzu",
+    "student_surname": "Memmedli",
+    "password": "aa2f1f86fd3e4b4a07edcfa5c34f694f0a49e1ca7960fcee266f25c8a4437997",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 12,
+          "i/e": 1,
+          "mark": [
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "6",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "7",
+            "9"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "6"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "9",
+            "10"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 66,
+      "Information Security": 37,
+      "Mathematical Analysis": 40,
+      "History of Azerbaijan": 48,
+      "Civil Defence": 52,
+      "XDIAK": 67
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "ismet924@gmail.com": {
+    "student_name": "Ismet",
+    "student_surname": "Memmedov",
+    "password": "620b03de4a5882f5ed17c7090554fe0aa62d7370ee9d89ae467486aa41a43c73",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "7",
+            "7",
+            "7"
+          ]
+        },
+        "Information Security": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "6",
+            "7",
+            "7",
+            "10"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "8",
+            "10",
+            "9",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "10",
+            "9",
+            "6",
+            "8"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10",
+            "9",
+            "8",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 68,
+      "Information Security": 64,
+      "Mathematical Analysis": 59,
+      "History of Azerbaijan": 21,
+      "Civil Defence": 48,
+      "XDIAK": 60
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "zakir563@gmail.com": {
+    "student_name": "Zakir",
+    "student_surname": "Qehremanov",
+    "password": "b690ce97da482ccb874d81ef53afd724fa59000bb2b0d9d1d391a2ee66f409ca",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "6",
+            "10",
+            "9"
+          ]
+        },
+        "Information Security": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "8",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "10",
+            "8",
+            "10",
+            "7"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "6",
+            "8",
+            "7",
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "10",
+            "9",
+            "8",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 34,
+      "Information Security": 38,
+      "Mathematical Analysis": 37,
+      "History of Azerbaijan": 26,
+      "Civil Defence": 65,
+      "XDIAK": 24
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "ismayil817@gmail.com": {
+    "student_name": "Ismayil",
+    "student_surname": "Qaribov",
+    "password": "78854ac1cdc58e6bd88130b06e2505cdeb28bbc61305a4e588540689bb742002",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "8",
+            "9"
+          ]
+        },
+        "Information Security": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "9",
+            "6",
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6",
+            "10"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "8",
+            "8"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "8"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 73,
+      "Information Security": 45,
+      "Mathematical Analysis": 43,
+      "History of Azerbaijan": 38,
+      "Civil Defence": 68,
+      "XDIAK": 50
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "anar246@gmail.com": {
+    "student_name": "Anar",
+    "student_surname": "Ramazanov",
+    "password": "3228c7fe3c13afcce8ae12486eed70dce094461069d71f25126f223d1ae3925b",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "7",
+            "7",
+            "6",
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6",
+            "6",
+            "9",
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9",
+            "7",
+            "6",
+            "6"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "6",
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "10",
+            "6"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "8",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 65,
+      "Information Security": 69,
+      "Mathematical Analysis": 59,
+      "History of Azerbaijan": 52,
+      "Civil Defence": 34,
+      "XDIAK": 61
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "amin693@gmail.com": {
+    "student_name": "Amin",
+    "student_surname": "Rzayev",
+    "password": "d4683bfa00231bb5bb843df00d1562b05d513befbba2ad406dea5b0599f2feb5",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "6",
+            "9",
+            "9",
+            "6"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9",
+            "6",
+            "9"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "6",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "9",
+            "10",
+            "6",
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "8"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "7",
+            "6",
+            "8"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 70,
+      "Information Security": 36,
+      "Mathematical Analysis": 21,
+      "History of Azerbaijan": 72,
+      "Civil Defence": 58,
+      "XDIAK": 71
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "qadir428@gmail.com": {
+    "student_name": "Qadir",
+    "student_surname": "Rustemov",
+    "password": "8f6ab91b25eb5bce857481b8309bc3235a776560405f3c8aeb51e6492627dc27",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "6"
+          ]
+        },
+        "Information Security": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "6",
+            "8",
+            "8",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "10",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6",
+            "8"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "7",
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "10",
+            "6",
+            "7"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 32,
+      "Information Security": 77,
+      "Mathematical Analysis": 71,
+      "History of Azerbaijan": 22,
+      "Civil Defence": 31,
+      "XDIAK": 36
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "nergiz572@gmail.com": {
+    "student_name": "Nergiz",
+    "student_surname": "Rehimli",
+    "password": "67eb9d5d4e38a257967d233319bf3550802dfa3b63a9d49f538b4d37177f1a4b",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "7",
+            "10",
+            "7",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "9",
+            "6",
+            "9",
+            "10"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "9",
+            "9",
+            "6",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "7",
+            "7",
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "8",
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "7"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 30,
+      "Information Security": 21,
+      "Mathematical Analysis": 58,
+      "History of Azerbaijan": 30,
+      "Civil Defence": 76,
+      "XDIAK": 58
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "elsen861@gmail.com": {
+    "student_name": "Elsen",
+    "student_surname": "Sultanov",
+    "password": "1118e92d3006bfbd57ed96f7b1fc0a93099db8f69b79e599d86f14576d9c47e2",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "6",
+            "7",
+            "7",
+            "9"
+          ]
+        },
+        "Information Security": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "10",
+            "10",
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "9",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "10",
+            "6",
+            "9"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9",
+            "6",
+            "8"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "7",
+            "6",
+            "9",
+            "10"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 77,
+      "Information Security": 40,
+      "Mathematical Analysis": 28,
+      "History of Azerbaijan": 69,
+      "Civil Defence": 67,
+      "XDIAK": 57
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "guldane315@gmail.com": {
+    "student_name": "Guldane",
+    "student_surname": "Seferova",
+    "password": "e4ca6dad580198278cd0478d3001084d7bec92c2c9705e2e2ecf0b17d68d9ef8",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "9",
+            "8",
+            "10",
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "6",
+            "8",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "8"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "9",
+            "9"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "6",
+            "10",
+            "8",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 37,
+      "Information Security": 37,
+      "Mathematical Analysis": 53,
+      "History of Azerbaijan": 54,
+      "Civil Defence": 47,
+      "XDIAK": 24
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "ayten749@gmail.com": {
+    "student_name": "Ayten",
+    "student_surname": "Semedzade",
+    "password": "bb25644612eb0d209d6b8121f4e8482b3ad0aaedb0217b29970c9c322ce7948a",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "6"
+          ]
+        },
+        "Information Security": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "6",
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "7",
+            "9",
+            "7"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9",
+            "7",
+            "10"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "9",
+            "9",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "8"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 43,
+      "Information Security": 54,
+      "Mathematical Analysis": 42,
+      "History of Azerbaijan": 44,
+      "Civil Defence": 62,
+      "XDIAK": 40
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "zehra682@gmail.com": {
+    "student_name": "Zehra",
+    "student_surname": "Velibeyova",
+    "password": "561af511ad2914ce5eb3d7e4d5b71e2697dc2531f984dd7fcb7d42b539516734",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "6",
+            "8",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "8",
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "10",
+            "6"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "7",
+            "9",
+            "10",
+            "6"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10",
+            "7",
+            "10",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 22,
+      "Information Security": 45,
+      "Mathematical Analysis": 75,
+      "History of Azerbaijan": 47,
+      "Civil Defence": 53,
+      "XDIAK": 58
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "yusif457@gmail.com": {
+    "student_name": "Yusif",
+    "student_surname": "Zerbiyev",
+    "password": "322699fc806543aa8ebe09a353e5fa592675fa758caca8f99054c5d94ad46509",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9",
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6",
+            "7",
+            "9",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "10",
+            "9"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "10"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 77,
+      "Information Security": 32,
+      "Mathematical Analysis": 28,
+      "History of Azerbaijan": 57,
+      "Civil Defence": 37,
+      "XDIAK": 78
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "turan936@gmail.com": {
+    "student_name": "Turan",
+    "student_surname": "Ismayilov",
+    "password": "40e7695e76a4550e5a715aa1d77b185587837162fd14d321f3aa3364db4715c8",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "7"
+          ]
+        },
+        "Information Security": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "6",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "8",
+            "6",
+            "6"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 79,
+      "Information Security": 61,
+      "Mathematical Analysis": 77,
+      "History of Azerbaijan": 31,
+      "Civil Defence": 65,
+      "XDIAK": 42
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "abdullah284@gmail.com": {
+    "student_name": "Abdullah",
+    "student_surname": "Shabanov",
+    "password": "692fe7f9548336fbea4776ad3f99a1eccd8813cd7b021e8ac949835d80b96fe6",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6",
+            "9"
+          ]
+        },
+        "Information Security": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "7"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6",
+            "10",
+            "8",
+            "9"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "9",
+            "8"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "10",
+            "7",
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "9",
+            "10"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 38,
+      "Information Security": 71,
+      "Mathematical Analysis": 77,
+      "History of Azerbaijan": 52,
+      "Civil Defence": 59,
+      "XDIAK": 75
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "leyla591@gmail.com": {
+    "student_name": "Leyla",
+    "student_surname": "Ehmedova",
+    "password": "04692d46b89b0adb644fe297ca5eeaf2ae6ea78918e686fae98f3108b38f9dc6",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        },
+        "Information Security": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "9",
+            "8",
+            "9",
+            "8"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "9",
+            "10"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "6",
+            "10",
+            "8",
+            "10"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "10",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "8",
+            "8",
+            "6",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 75,
+      "Information Security": 79,
+      "Mathematical Analysis": 55,
+      "History of Azerbaijan": 53,
+      "Civil Defence": 34,
+      "XDIAK": 58
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "ibrahim673@gmail.com": {
+    "student_name": "Ibrahim",
+    "student_surname": "Eli",
+    "password": "ded089a0b43b80b1312018ec38ec688773b2d13d8ade0ecaf7a38993a4fcd00b",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "9",
+            "9",
+            "6"
+          ]
+        },
+        "Information Security": {
+          "q/b": 9,
+          "i/e": 4,
+          "mark": [
+            "6",
+            "7",
+            "9"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "9"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "9",
+            "7",
+            "10",
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "7",
+            "6",
+            "7",
+            "8"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 73,
+      "Information Security": 51,
+      "Mathematical Analysis": 54,
+      "History of Azerbaijan": 60,
+      "Civil Defence": 44,
+      "XDIAK": 57
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "togrula435@gmail.com": {
+    "student_name": "Togrul",
+    "student_surname": "Aliyev",
+    "password": "310fe84e718a02046e21a15b18b78929f67d0964fb9870be63df618b015d3f59",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "7"
+          ]
+        },
+        "Information Security": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "10",
+            "8",
+            "10"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "9",
+            "6"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "9",
+            "10"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 4,
+          "i/e": 9,
+          "mark": [
+            "8",
+            "6",
+            "6"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "6",
+            "6",
+            "9",
+            "9"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 48,
+      "Information Security": 64,
+      "Mathematical Analysis": 54,
+      "History of Azerbaijan": 54,
+      "Civil Defence": 75,
+      "XDIAK": 49
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "nurana829@gmail.com": {
+    "student_name": "Nurana",
+    "student_surname": "Elesgerova",
+    "password": "86e14f4efcfa57c838ef881d2b52f39850db536b8959600f714dfe8fd15df80b",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "6",
+            "9"
+          ]
+        },
+        "Information Security": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "7",
+            "6",
+            "7",
+            "6"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "6",
+            "7"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "8",
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "6",
+            "9",
+            "8"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 67,
+      "Information Security": 59,
+      "Mathematical Analysis": 79,
+      "History of Azerbaijan": 80,
+      "Civil Defence": 76,
+      "XDIAK": 38
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "husnu164@gmail.com": {
+    "student_name": "Husnu",
+    "student_surname": "Esgerov",
+    "password": "1b9fd13d91dda3ad8bbfe8d58d93c4fb8d3a55053dc98019b34701e4a3948a84",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "10",
+            "9",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "9"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 0,
+          "i/e": 13,
+          "mark": [
+            "10"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "7"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 2,
+          "i/e": 11,
+          "mark": [
+            "10",
+            "10",
+            "10",
+            "7"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 5,
+          "i/e": 8,
+          "mark": [
+            "8",
+            "6",
+            "7"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 58,
+      "Information Security": 77,
+      "Mathematical Analysis": 52,
+      "History of Azerbaijan": 68,
+      "Civil Defence": 76,
+      "XDIAK": 72
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  },
+  "riyad758@gmail.com": {
+    "student_name": "Riyad",
+    "student_surname": "Ezimov",
+    "password": "5e535db807e2ccc636da5899f3fb1cd680399f8ba293fcc6741d70a8d4527b1d",
+    "ban": {
+      "condition": false,
+      "start": 0
+    },
+    "journal": {
+      "subjects": {
+        "Programming": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "10",
+            "10"
+          ]
+        },
+        "Information Security": {
+          "q/b": 6,
+          "i/e": 7,
+          "mark": [
+            "9"
+          ]
+        },
+        "Mathematical Analysis": {
+          "q/b": 7,
+          "i/e": 6,
+          "mark": [
+            "9",
+            "10",
+            "8"
+          ]
+        },
+        "History of Azerbaijan": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "10",
+            "10"
+          ]
+        },
+        "Civil Defence": {
+          "q/b": 3,
+          "i/e": 10,
+          "mark": [
+            "8",
+            "10"
+          ]
+        },
+        "XDIAK": {
+          "q/b": 1,
+          "i/e": 12,
+          "mark": [
+            "10",
+            "10",
+            "6"
+          ]
+        }
+      }
+    },
+    "exam_results": {
+      "Programming": 68,
+      "Information Security": 67,
+      "Mathematical Analysis": 34,
+      "History of Azerbaijan": 70,
+      "Civil Defence": 71,
+      "XDIAK": 66
+    },
+    "subjects": {
+      "Programming": 6,
+      "Information Security": 6,
+      "Mathematical Analysis": 6,
+      "History of Azerbaijan": 5,
+      "Civil Defence": 3,
+      "XDIAK": 4
+    }
+  }
+}

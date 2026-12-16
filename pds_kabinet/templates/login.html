@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Login{% endblock %}
+{% block body_class %}auth{% endblock %}
+{% block layout %}
+<div class="auth-wrap">
+  <section class="auth-hero">
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+    <div class="hero-inner">
+      <span class="brand-mark big">PK</span>
+      <h1>Welcome to <span class="grad">PDS Kabinet</span></h1>
+      <p>Your digital campus: journals, attendance, exam scores and final results in one place, for students and teachers.</p>
+      <ul class="hero-points">
+        <li><b>📒</b> Live digital journal with attendance and marks</li>
+        <li><b>📝</b> Exam results out of 80 for six subjects</li>
+        <li><b>🎓</b> Final results calculated automatically</li>
+        <li><b>🔐</b> 3 password attempts, then a 30 second lock</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="auth-card-wrap">
+    <form class="auth-card" method="post" action="{{ url_for('login') }}">
+      <h2>Sign in</h2>
+      <p class="muted">Login as</p>
+      <div class="role-switch" role="tablist">
+        <label class="{{ 'on' if role=='student' }}"><input type="radio" name="role" value="student" {{ 'checked' if role=='student' }}>🎒 Student</label>
+        <label class="{{ 'on' if role=='teacher' }}"><input type="radio" name="role" value="teacher" {{ 'checked' if role=='teacher' }}>👩‍🏫 Teacher</label>
+      </div>
+
+      {% include "_flash.html" %}
+
+      <label class="field">
+        <span>Mail address</span>
+        <input type="email" name="mail" value="{{ mail }}" placeholder="name@gmail.com" required autofocus>
+      </label>
+      <label class="field">
+        <span>Password</span>
+        <div class="pw">
+          <input type="password" name="password" placeholder="••••••••" required>
+          <button type="button" class="eye" data-toggle-pw>👁</button>
+        </div>
+      </label>
+
+      {% if ban_left %}
+        <div class="ban" data-ban="{{ ban_left }}">🔒 Locked. Try again in <b>{{ ban_left }}</b>s</div>
+      {% endif %}
+
+      <button class="btn primary wide" type="submit" {{ 'disabled' if ban_left }}>Login →</button>
+      <a class="forgot-link" id="forgot-link" href="{{ url_for('forgot', mail=mail) }}" {{ 'hidden' if role=='teacher' }}>Forgot password?</a>
+      <p class="tiny muted center">Student Management System · {{ year }}</p>
+    </form>
+  </section>
+</div>
+<script>
+  document.querySelectorAll('.role-switch label').forEach(l => l.addEventListener('click', () => {
+    document.querySelectorAll('.role-switch label').forEach(x => x.classList.remove('on'));
+    l.classList.add('on');
+    document.getElementById('forgot-link').hidden = l.querySelector('input').value !== 'student';
+  }));
+</script>
+{% endblock %}

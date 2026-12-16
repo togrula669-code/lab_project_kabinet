@@ -1,0 +1,33 @@
+{% extends "_teacher.html" %}
+{% block title %}Exam results{% endblock %}
+{% block heading %}Teacher's Exam Results{% endblock %}
+{% block content %}
+<section class="card">
+  <div class="card-head">
+    <h3>📝 {{ t_subject }} exam · out of {{ exam_max }}</h3>
+    <input class="search" data-filter="#exams" placeholder="🔎 Search student…">
+  </div>
+  <div class="table-wrap">
+  <table id="exams">
+    <thead><tr><th>Student</th><th>Current result</th><th class="right">New result</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr>
+        <td><span class="mini-av">{{ r.name[0] }}</span><span>{{ r.name }}<small class="block muted">{{ r.mail }}</small></span></td>
+        <td>
+          <div class="score-line"><span class="bar"><i class="{{ 'good' if r.exam >= 56 else ('warn' if r.exam >= 36 else 'bad') }}" style="width: {{ r.exam / exam_max * 100 }}%"></i></span><b>{{ r.exam }}</b></div>
+        </td>
+        <td class="right">
+          <form method="post" class="row-form">
+            <input type="hidden" name="mail" value="{{ r.mail }}">
+            <input type="number" name="result" min="0" max="{{ exam_max }}" placeholder="0–{{ exam_max }}" required>
+            <button class="btn primary sm">Save</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endblock %}
